@@ -1,0 +1,151 @@
+<html>
+
+<head>
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-top: 1rem;
+        }
+
+        section {
+            padding: 2rem;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            background: #e0f7e9;
+            margin: 5px 0;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        .projects .project {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        form input,
+        form textarea {
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            background: #169a1a;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #155618;
+        }
+
+        footer {
+            text-align: center;
+            background: #333;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>SABBANA TRIVENI</h1>
+        <img src="https://photos.google.com/photo/AF1QipNsvkT-fsapcD3e0wp0ZLVWoWsvjErzyHSU5zW5" alt="Profile Picture">
+
+        <p>Hello! I am SABBANA TRIVENI, a passionate learner and aspiring developer.</p>
+    </header>
+
+    <!-- Education -->
+    <section class="education">
+        <h2>Education</h2>
+        <p><strong>MCA</strong> - KONERU LAKSHMAIAH UNVERSITY(2024–2026)</p>
+        <p><strong>BSC</strong> - RISHI UBR WOMEN'S COLLEGE(2021–2024)</p>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python, Java</li>
+            <li>Database Management (MySQL, MongoDB)</li>
+        </ul>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Mobile Nutrition Tracking System for Improving Dietary Habits in Type 2 Diabetes Patients</h3>
+            <p>A mobile app that tracks meals, analyzes nutrient intake, and provides personalized guidance to improve
+                dietary habits in people with type 2 diabetes.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form onsubmit="return false;">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Your Name | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
