@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Google Homepage — HTML/CSS Clone (Task 3)</title>
+    <!-- Using Google Fonts for a clean, modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* ----------------------
+       Reset & base
+       ---------------------- */
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            color: #202124;
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* ----------------------
+       Page layout
+       ---------------------- */
+        .main {
+            flex: 1 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 16px;
+        }
+
+        .center {
+            width: 100%;
+            max-width: 760px;
+            text-align: center;
+        }
+
+        /* ----------------------
+       Logo (playful Google-like colors)
+       ---------------------- */
+        .logo {
+            font-size: 96px;
+            line-height: 1;
+            font-weight: 400;
+            margin-bottom: 24px;
+            user-select: none;
+        }
+
+        .logo .g {
+            color: #4285F4;
+        }
+
+        .logo .o1 {
+            color: #EA4335;
+        }
+
+        .logo .o2 {
+            color: #FBBC05;
+        }
+
+        .logo .g2 {
+            color: #4285F4;
+        }
+
+        .logo .l {
+            color: #34A853;
+        }
+
+        .logo .e {
+            color: #EA4335;
+        }
+
+        /* ----------------------
+       Search box
+       ---------------------- */
+        .search-wrap {
+            display: flex;
+            justify-content: center;
+            margin: 0 auto 18px;
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 584px;
+            border: 1px solid #dfe1e5;
+            border-radius: 24px;
+            padding: 10px 14px;
+            box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+            transition: box-shadow .12s ease, border-color .12s ease;
+        }
+
+        .search:focus-within {
+            border-color: rgba(66, 133, 244, 0.6);
+            box-shadow: 0 1px 6px rgba(66, 133, 244, 0.24);
+        }
+
+        .search input {
+            border: none;
+            outline: none;
+            flex: 1 1 auto;
+            font-size: 18px;
+            padding: 6px 8px;
+            background: transparent;
+        }
+
+        .search .mic {
+            margin-left: 8px;
+            width: 24px;
+            height: 24px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            opacity: .6;
+        }
+
+        /* ----------------------
+       Buttons
+       ---------------------- */
+        .buttons {
+            margin-top: 18px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            border: 1px solid #f8f9fa;
+            background: #f8f9fa;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            color: #3c4043;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn:hover {
+            filter: brightness(.98);
+        }
+
+        /* ----------------------
+       Footer (minimal)
+       ---------------------- */
+        .footer {
+            border-top: 1px solid #eee;
+            padding: 14px 24px;
+            font-size: 14px;
+            color: #5f6368;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            \ 
+        }
+
+        .footer .left,
+        .footer .right {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .footer a {
+            color: #5f6368;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* ----------------------
+       Responsive tweaks
+       ---------------------- */
+        @media (max-width:480px) {
+            .logo {
+                font-size: 64px;
+            }
+
+            .search {
+                padding: 8px 12px;
+            }
+
+            .search input {
+                font-size: 16px;
+            }
+
+            .btn {
+                padding: 7px 12px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="main">
+        <div class="center" role="main">
+            <!-- Logo: letter spans for colored letters -->
+            <h1 class="logo" aria-hidden="true">
+                <span class="g">G</span>
+                <span class="o1">o</span>
+                <span class="o2">o</span>
+                <span class="g2">g</span>
+                <span class="l">l</span>
+                <span class="e">e</span>
+            </h1>
+
+            <!-- Search area (visual only) -->
+            <div class="search-wrap">
+                <form class="search" role="search" onsubmit="return false;" aria-label="Search">
+                    <input type="search" aria-label="Search" placeholder="Search Google or type a URL" />
+                    <!-- Decorative mic icon (pure CSS SVG) -->
+                    <span class="mic" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            focusable="false">
+                            <path
+                                d="M12 15C13.66 15 15 13.66 15 12V6C15 4.34 13.66 3 12 3C10.34 3 9 4.34 9 6V12C9 13.66 10.34 15 12 15Z"
+                                stroke="#5f6368" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            </path>
+                            <path d="M19 12C19 15.31 16.31 18 13 18H11C7.69 18 5 15.31 5 12" stroke="#5f6368"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M12 19V22" stroke="#5f6368" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path>
+                        </svg>
+                    </span>
+                </form>
+            </div>
+
+            <!-- Action buttons (visual only) -->
+            <div class="buttons" role="group" aria-label="Search actions">
+                <button class="btn" type="button">Google Search</button>
+                <button class="btn" type="button">I'm Feeling Lucky</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Minimal footer similar to the Google landing page layout -->
+    <footer class="footer">
+        <div class="left">
+            <span>India</span>
+        </div>
+        <div class="right">
+            <a href="#">About</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </div>
+    </footer>
+</body>
+
+</html>
